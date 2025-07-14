@@ -1,5 +1,8 @@
 Describes how to create a data-driven fusion item. These items always have the minecraft id of `gimme-that-gimmick:data_driven_fusion`, regardless of the clientside representation of the item.
 
+## Give Command
+`/gimme-that-gimmick give <player> fusion_form <item id>`
+
 ## File Location
 `data/<namespace>/gimme-that-gimmick/item/key_item/fusion/<path>.json`
 

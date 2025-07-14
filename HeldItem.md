@@ -1,5 +1,8 @@
 Describes a custom held item that can be used in battle.
 
+## Give Command
+`/gimme-that-gimmick give <player> held_item <item id>`
+
 ## File Location
 `data/<namespace>/gimme-that-gimmick/item/held_items/<path>.json`
 

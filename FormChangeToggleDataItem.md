@@ -1,5 +1,8 @@
 Describes how to create a data-driven form toggle item. These items always have the minecraft id of `gimme-that-gimmick:data_driven_toggle`, regardless of the clientside representation of the item.
 
+## Give Command
+`/gimme-that-gimmick give <player> toggle_form <item id>`
+
 ## File Location
 `data/<namespace>/gimme-that-gimmick/item/key_item/form_toggle/<path>.json`
 

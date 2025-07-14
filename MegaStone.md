@@ -1,5 +1,8 @@
 Describes a complete held item that can be used to perform mega evolution when included in a datapack.
 
+## Give Command
+`/gimme-that-gimmick give <player> megastone <item id>`
+
 ## File Location
 `data/<namespace>/gimme-that-gimmick/item/megastone/<path>.json`
 
