@@ -8,6 +8,9 @@ Describes a predicate against a Pokemon. Each field is a condition that the Poke
 | `requiredAspects` | List of Strings | _Optional_ | If present, the Pokemon must contain all aspects in this list. |
 | `blacklistedAspects` | List of Strings | _Optional_ | If present, the Pokemon cannot contain any of the aspects in this list. |
 
+> [!NOTE]
+> Showdown ids are defined as the name of the Pokemon or form, all lowercase letters with no numbers or special characters. This is commonly just the name of the species file.
+
 ## Examples
 Accept any Pokemon with the `alolan` aspect:
 ```json
@@ -34,6 +37,3 @@ Accept any regional variant:
     ]
 }
 ```
-
-## Notes
-Showdown ids are defined as the name of the Pokemon or form, all lowercase letters with no numbers or special characters. This is commonly just the name of the species file.
