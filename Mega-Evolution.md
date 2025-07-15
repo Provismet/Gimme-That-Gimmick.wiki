@@ -10,7 +10,7 @@ The following items are considered valid Mega Bracelets by Gimme That Gimmick.
   - There is also a `gimme-that-gimmick:key_stone` enchantment provided by GTG, which contains this component.
 
 ## Mega Stones
-Gimme That Gimmick includes all vanilla mega stones in the creative menu. Custom mega stones can be made via addon mods, Filament, or through [datapack functionality](https://github.com/Provismet/Gimme-That-Gimmick/wiki/MegaStone).
+Gimme That Gimmick includes all vanilla mega stones in the creative menu. Custom mega stones can be made via addons, Filament, or through [datapack functionality](https://github.com/Provismet/Gimme-That-Gimmick/wiki/MegaStone).
 
 ## Activatation
 ### In-Battle
@@ -19,7 +19,7 @@ In order to mega evolve, the user must _start_ the battle with a mega bracelet (
 When selecting a move, the user presses the mega button first. The Pokemon will then mega evolve on that turn and perform its move.
 
 ### Out of Battle
-Using an item in the `gimme-that-gimmick:key_stones` tag on a Pokemon will allow it to mega evolve out of battle. A player may only have one Pokemon mega evolved out of battle at any given time.
+Using an item in the `gimme-that-gimmick:key_stones` tag on a Pokemon will allow it to mega evolve out of battle if it is holding the correct stone. A player may only have one Pokemon mega evolved out of battle at any given time.
 
 The Pokemon will revert to its default state when a battle begins.
 
