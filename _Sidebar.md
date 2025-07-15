@@ -1,6 +1,6 @@
 ### Gimmicks
 [Mega Evolution](https://github.com/Provismet/Gimme-That-Gimmick/wiki/Mega-Evolution)  
-[Z-Moves](https://github.com/Provismet/Gimme-That-Gimmick/wiki/Z-Moves)  
+[Z-Moves](https://github.com/Provismet/Gimme-That-Gimmick/wiki/Z%E2%80%90Moves)  
 [Ultra Burst](https://github.com/Provismet/Gimme-That-Gimmick/wiki/Ultra-Burst)  
 [Dynamax](https://github.com/Provismet/Gimme-That-Gimmick/wiki/Dynamax)  
 [Terastallization](https://github.com/Provismet/Gimme-That-Gimmick/wiki/Terastallization)
