@@ -10,7 +10,7 @@ Describes a complete held item that can be used to perform mega evolution when i
 | Field | Type | Default | Description |
 | :---- | :--- | :------ | :---------- |
 | `item` | [DataItem](https://github.com/Provismet/Gimme-That-Gimmick/wiki/DataItem) | | The vanilla item to build and apply data to. |
-| `megaEvolution` | [MegaEvolution](https://github.com/Provismet/Gimme-That-Gimmick/wiki/MegaEvolution) | | The mega evolution data to use. |
+| `megaEvolution` | [MegaEvolution](https://github.com/Provismet/Gimme-That-Gimmick/wiki/Mega-Evolution-(Data)) | | The mega evolution data to use. |
 | `showdownId` | String | | The id of the item in Showdown, required for use in battle. |
 
 ## Examples
