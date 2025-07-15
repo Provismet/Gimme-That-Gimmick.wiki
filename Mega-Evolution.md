@@ -7,7 +7,7 @@ The following items are considered valid Mega Bracelets by Gimme That Gimmick.
 - Any item with the `gimme-that-gimmick:key_stone` item data component.
   - Which includes the built-in mega bracelet item.
 - Any item enchanted with an enchantment that contains the `gimme-that-gimmick:key_stone` enchantment component.
-  - There is also a `gimme-that-gimmick:key_stone` enchantment provides which contains this component.
+  - There is also a `gimme-that-gimmick:key_stone` enchantment provided by GTG, which contains this component.
 
 ## Mega Stones
 Gimme That Gimmick includes all vanilla mega stones in the creative menu. Custom mega stones can be made via addon mods, Filament, or through [datapack functionality](https://github.com/Provismet/Gimme-That-Gimmick/wiki/MegaStone).
