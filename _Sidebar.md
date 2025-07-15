@@ -12,7 +12,7 @@
 ---
 
 ### Item Data Components
-[MegaEvolution](https://github.com/Provismet/Gimme-That-Gimmick/wiki/MegaEvolution)  
+[MegaEvolution](https://github.com/Provismet/Gimme-That-Gimmick/wiki/Mega-Evolution-(Data))  
 [FormToggle](https://github.com/Provismet/Gimme-That-Gimmick/wiki/FormToggle)  
 [Fusion](https://github.com/Provismet/Gimme-That-Gimmick/wiki/Fusion)  
 [DataItem](https://github.com/Provismet/Gimme-That-Gimmick/wiki/DataItem)
