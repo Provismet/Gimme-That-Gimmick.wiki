@@ -1,6 +1,8 @@
 ### Gimmicks
 [Mega Evolution](https://github.com/Provismet/Gimme-That-Gimmick/wiki/Mega-Evolution)
 
+---
+
 ### Registries
 [BattleForm](https://github.com/Provismet/Gimme-That-Gimmick/wiki/BattleForm)  
 [FormChangeFusionDataItem](https://github.com/Provismet/Gimme-That-Gimmick/wiki/FormChangeFusionDataItem)  
