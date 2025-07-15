@@ -1,4 +1,4 @@
-Registries  
+## Registries  
 [BattleForm](https://github.com/Provismet/Gimme-That-Gimmick/wiki/BattleForm)  
 [FormChangeFusionDataItem](https://github.com/Provismet/Gimme-That-Gimmick/wiki/FormChangeFusionDataItem)  
 [FormChangeToggleDataItem](https://github.com/Provismet/Gimme-That-Gimmick/wiki/FormChangeToggleDataItem)  
