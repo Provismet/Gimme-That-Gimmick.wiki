@@ -24,7 +24,7 @@ Using an item in the `gimme-that-gimmick:key_stones` tag on a Pokemon will allow
 The Pokemon will revert to its default state when a battle begins.
 
 ## Visual Effect
-Mega Evolution has has reserved identifiers for [EffectsData](https://github.com/Provismet/Gimme-That-Gimmick/wiki/EffectsData).
+Mega Evolution has reserved identifiers for [EffectsData](https://github.com/Provismet/Gimme-That-Gimmick/wiki/EffectsData).
 
 ### In-Battle
 When a Pokemon mega evolves, GTG will attempt to run the following effects in order, stopping when one is found.
