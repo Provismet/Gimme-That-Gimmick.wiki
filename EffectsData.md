@@ -55,7 +55,7 @@ Example of a particle effect using Cobblemon's Snowstorm system.
         ]
     },
     "sound": {
-        "sound_id": "minecraft:block.amethyst_block.chime"
+        "sound_id": "minecraft:block.amethyst_block.step"
     }
 }
 ```
