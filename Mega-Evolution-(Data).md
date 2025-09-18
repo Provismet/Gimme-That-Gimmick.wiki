@@ -26,3 +26,20 @@ A basic mega stone for Gardevoir:
     }
 }
 ```
+
+A basic example for Mega Charizard X:
+```json
+"megaEvolution": {
+    "pokemon": {
+        "formShowdownIds": [
+            "normal"
+        ],
+        "speciesShowdownIds": [
+            "charizard"
+        ]
+    },
+    "appliedFeatures": {
+        "mega_evolution": "mega_x"
+    }
+}
+```
