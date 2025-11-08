@@ -1,6 +1,7 @@
 Mega Evolution is a gimmick mechanic that allows one Pokemon on your team to enter its mega form once per battle.
 
 ## Mega Bracelets
+The player must be holding a mega braclet (or have it equipped as armour) before the start of battle.  
 The following items are considered valid Mega Bracelets by Gimme That Gimmick.
 - Any item in the `gimme-that-gimmick:key_stones` tag.
   - Which includes the built-in mega bracelet item.
