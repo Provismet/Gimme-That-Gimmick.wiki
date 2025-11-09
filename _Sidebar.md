@@ -1,3 +1,5 @@
+[Home](https://github.com/Provismet/Gimme-That-Gimmick/wiki)
+
 ### Gimmicks
 [Mega Evolution](https://github.com/Provismet/Gimme-That-Gimmick/wiki/Mega-Evolution)  
 [Z-Moves](https://github.com/Provismet/Gimme-That-Gimmick/wiki/Z%E2%80%90Moves)  
