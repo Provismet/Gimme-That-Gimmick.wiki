@@ -12,7 +12,7 @@ The following items are considered valid Mega Bracelets by Gimme That Gimmick.
 ## Mega Stones
 Gimme That Gimmick includes all vanilla mega stones in the creative menu. Custom mega stones can be made via addons, Filament, or through [datapack functionality](https://github.com/Provismet/Gimme-That-Gimmick/wiki/MegaStone).
 
-## Activatation
+## Activation
 ### In-Battle
 In order to mega evolve, the user must _start_ the battle with a mega bracelet (or equivalent) equipped. The Pokemon to mega evolve must be equipped with the correct mega stone.
 

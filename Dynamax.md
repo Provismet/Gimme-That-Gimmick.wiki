@@ -15,7 +15,7 @@ Some Pokemon can instead Gigantamax. This is an alternate version of Dynamax tha
 ## Dynamax Level
 The Dynamax Level determines how much increased max HP a Pokemon receives when Dynamaxing. This level goes up to 10 by default and is viewable in the summary tab. Feeding a Pokemon with Dynamax Candy will increase its Dynamax Level by 1.
 
-## Activatation
+## Activation
 In order to use Dynamax, the user must _start_ the battle with a Dynamax Band (or equivalent) equipped and be standing close to a Power Spot block. During move-selection a Dynamax toggle button will appear, allowing the user to Dynamax and select a Max Move.
 
 You can only Dynamax one Pokemon per battle.

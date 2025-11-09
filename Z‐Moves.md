@@ -12,7 +12,7 @@ The following items are considered valid Z-Rings by Gimme That Gimmick.
 ## Z-Crystals
 Gimme That Gimmick includes all vanilla Z-Crystals in the creative menu. Z-Crystals only require a Showdown mapping to function and can be made via addons or [datapack functionality](https://github.com/Provismet/Gimme-That-Gimmick/wiki/HeldItem).
 
-## Activatation
+## Activation
 In order to use a Z-Move, the user must _start_ the battle with a Z-Ring (or equivalent) equipped. After pressing the toggle in the move selection screen, you can select a Z-Move based on the type of Z-Crystal held by the Pokemon and the moves in its moveset.
 
 You can only use one Z-Move per battle.
