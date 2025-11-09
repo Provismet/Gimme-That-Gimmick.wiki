@@ -1,4 +1,7 @@
 [Home](https://github.com/Provismet/Gimme-That-Gimmick/wiki)
+[FAQ](https://github.com/Provismet/Gimme-That-Gimmick/wiki/FAQ)
+
+---
 
 ### Gimmicks
 [Mega Evolution](https://github.com/Provismet/Gimme-That-Gimmick/wiki/Mega-Evolution)  
