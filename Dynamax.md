@@ -12,6 +12,8 @@ The following items are considered valid Dynamax Bands by Gimme That Gimmick.
 ## Gigantamax
 Some Pokemon can instead Gigantamax. This is an alternate version of Dynamax that also gives the Pokemon a new form. A Pokemon must have the Gigantax Factor in order to do this. Feeding a Pokemon with Max Soup will toggle their Gigantamax Factor.
 
+Using a Dynamax Band on a Pokemon will display its Gigantamax Factor and Dynamax Level.
+
 ## Dynamax Level
 The Dynamax Level determines how much increased max HP a Pokemon receives when Dynamaxing. This level goes up to 10 by default and is viewable in the summary tab. Feeding a Pokemon with Dynamax Candy will increase its Dynamax Level by 1.
 
@@ -23,7 +25,6 @@ You can only Dynamax one Pokemon per battle.
 ## Visual Effect
 Dynamax has reserved identifiers for [EffectsData](https://github.com/Provismet/Gimme-That-Gimmick/wiki/EffectsData).
 
-### In-Battle
 When a Pokemon uses a Z-Move, GTG will attempt to run the following effects in order, stopping when one is found.
 - `gimme-that-gimmick:dynamax_<SPECIES + FORM SHOWDOWN ID>`
 - `gimme-that-gimmick:dynamax`

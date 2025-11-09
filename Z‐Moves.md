@@ -20,7 +20,6 @@ You can only use one Z-Move per battle.
 ## Visual Effect
 Z-Moves have reserved identifiers for [EffectsData](https://github.com/Provismet/Gimme-That-Gimmick/wiki/EffectsData).
 
-### In-Battle
 When a Pokemon uses a Z-Move, GTG will attempt to run the following effects in order, stopping when one is found.
 - `gimme-that-gimmick:z_move_<SPECIES + FORM SHOWDOWN ID>_<TYPE>`
 - `gimme-that-gimmick:z_move_<SPECIES + FORM SHOWDOWN ID>`
