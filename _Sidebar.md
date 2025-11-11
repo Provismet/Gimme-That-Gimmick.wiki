@@ -1,4 +1,4 @@
-[Home](https://github.com/Provismet/Gimme-That-Gimmick/wiki)
+[Home](https://github.com/Provismet/Gimme-That-Gimmick/wiki)  
 [FAQ](https://github.com/Provismet/Gimme-That-Gimmick/wiki/FAQ)
 
 ---
