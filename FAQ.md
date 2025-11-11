@@ -38,7 +38,7 @@ abomasite: {
 }
 ```
 
-## How do I get this item?
+## How do I get certain items?
 It's up to you to create the answer to that question.
 
 Gimme That Gimmick adds new items and blocks but intentionally does not provide any method of obtaining those items. Servers must create their own methods for players to obtain the items. For example: putting Mega Stones in random loot from structures or creating a world gen feature to let patches of Max Mushrooms grow in the world.
